@@ -9,7 +9,7 @@ This repository contains Claude Code skill files (Markdown instructions and refe
 If you discover a security concern — for example, accidentally committed credentials, API keys, or sensitive data in any file — please report it privately:
 
 1. **Do not** open a public issue
-2. Email: arturseo-geo@users.noreply.github.com
+2. Email: artur@thegeolab.net
 3. Include: which file, what sensitive data, and how you found it
 
 We will respond within 48 hours and remove the sensitive data immediately.
