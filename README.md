@@ -1,35 +1,35 @@
 # memory-persistence-skill
 
-> **Also available as part of [claude-code-skills](https://github.com/arturseo-geo/claude-code-skills)** — a collection of 12 production-tested skills for Claude Code.
-
 > Built by **[Artur Ferreira](https://github.com/arturseo-geo)** @ **[The GEO Lab](https://thegeolab.net)**
-> [X @TheGEO_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
+> [𝕏 @TheGEO_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
 
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
+![Patterns](https://img.shields.io/badge/patterns-6-orange)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-skill-blueviolet)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/arturseo-geo/memory-persistence-skill/blob/main/CONTRIBUTING.md)
 
-Implement cross-session memory, persistent agent knowledge, and session continuity for Claude Code. Covers six memory patterns from simple CLAUDE.md injection to graph-based entity memory and MCP vector search.
+Cross-session memory and persistent agent knowledge for [Claude Code](https://docs.anthropic.com/en/docs/claude-code). Covers 6 memory patterns from simple CLAUDE.md injection to graph-based entity memory and MCP vector search, plus 7 retrieval strategies scaled by memory size.
 
-## Install
+## Who This Is For
 
-```bash
-git clone https://github.com/arturseo-geo/memory-persistence-skill.git ~/.claude/skills/memory-persistence
-```
+- **Claude Code users** tired of re-explaining context every session
+- **Agent builders** who need persistent knowledge across conversations
+- **Teams** who want shared project memory that survives compaction
+- **Anyone building AI agents** who needs a reference for memory architectures
 
-## File Structure
+## What Makes This Different
 
-- `SKILL.md` — Core skill instructions: six memory patterns, retrieval strategies, anti-patterns, quick reference
-- `references/patterns.md` — Memory architecture patterns: append-only log, key-value, graph-based, hybrid
-- `references/claude-md.md` — CLAUDE.md as memory: file locations, size budget, router pattern, team vs. personal
-- `references/hooks.md` — Stop, PreToolUse, PostToolUse hooks for auto-saving and auto-loading memory
-- `references/retrieval.md` — Retrieval strategies: recency, type filter, importance threshold, decay scoring, semantic search, compaction
-- `.github/ISSUE_TEMPLATE/bug-report.md` — Bug report template
-- `.github/ISSUE_TEMPLATE/platform-update.md` — Claude Code update template
-- `.github/pull_request_template.md` — Pull request template
-- `CONTRIBUTING.md` — Contribution guidelines
-- `SECURITY.md` — Security policy
+Most memory guides cover one approach. This skill covers the full spectrum with clear guidance on when to use each:
 
-## Memory Patterns Covered
+- ✅ **6 memory patterns** — from zero-config CLAUDE.md to production MCP vector search
+- ✅ **7 retrieval strategies** — scaled by memory size (50 entries → 5,000+)
+- ✅ **Hooks integration** — auto-save memory on Stop, PreToolUse, PostToolUse events
+- ✅ **Anti-pattern guide** — common mistakes that corrupt or bloat memory
+- ✅ **Graph-based memory** — entity relationships, not just key-value storage
+- ✅ **Production-tested** — patterns used daily across 5 production tools at The GEO Lab
+
+## Memory Patterns
 
 | Pattern | Complexity | Best for |
 |---|---|---|
@@ -47,29 +47,44 @@ git clone https://github.com/arturseo-geo/memory-persistence-skill.git ~/.claude
 | Load all | < 50 entries |
 | Recency (tail -N) | < 200 |
 | Type filter / key prefix | < 500 |
-| Importance threshold | < 1000 |
-| Decay scoring | < 1000 |
-| Combined scoring | < 5000 |
-| Semantic search (MCP) | 5000+ |
+| Importance threshold | < 1,000 |
+| Decay scoring | < 1,000 |
+| Combined scoring | < 5,000 |
+| Semantic search (MCP) | 5,000+ |
+
+## Install
+
+```bash
+# Clone
+git clone https://github.com/arturseo-geo/memory-persistence-skill.git ~/.claude/skills/memory-persistence
+
+# Or install all 12 skills at once
+git clone https://github.com/arturseo-geo/claude-code-skills.git
+cp -r claude-code-skills/skills/memory-persistence ~/.claude/skills/
+```
+
+## File Structure
+
+```
+memory-persistence-skill/
+├── SKILL.md                  — Core skill: 6 patterns, retrieval, anti-patterns, quick reference
+├── references/
+│   ├── patterns.md           — Memory architecture patterns: append-only, key-value, graph, hybrid
+│   ├── claude-md.md          — CLAUDE.md as memory: locations, size budget, router pattern
+│   ├── hooks.md              — Stop/PreToolUse/PostToolUse hooks for auto-save and auto-load
+│   └── retrieval.md          — Retrieval strategies: recency, type filter, decay, semantic search
+└── .github/                  — Issue templates and PR template
+```
 
 ## Related Repos
 
 - [claude-code-skills](https://github.com/arturseo-geo/claude-code-skills) — Full collection of 12 skills
-- [mcp-wordpress-setup](https://github.com/arturseo-geo/mcp-wordpress-setup) — WordPress MCP server setup
+- [context-engineering-skill](https://github.com/arturseo-geo/context-engineering-skill) — Companion skill for context window management
 
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines. Claude Code evolves quickly — issues and PRs welcome.
 
-## Acknowledgments
+---
 
-Built following the open-source best practice approach — reading community work for inspiration, writing original content, and crediting every source.
-
-**Based on:**
-- [Agent Skills specification](https://github.com/anthropics/skills) by Anthropic (Apache 2.0)
-
-All skill content is original writing. No files were copied or adapted from any source.
-
-## License
-
-[MIT](LICENSE)
+Built and maintained by **[Artur Ferreira](https://github.com/arturseo-geo)** @ **[The GEO Lab](https://thegeolab.net)** · [MIT License](LICENSE)
