@@ -1,6 +1,6 @@
 # memory-persistence-skill
 
-> Built by **[Artur Ferreira](https://github.com/arturseo-geo)** · **[thegeolab.net](https://thegeolab.net)** · [𝕏 @TheGEO_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
+> Built by **[Artur Ferreira](https://github.com/arturseo-geo)** @ **The GEO Lab** · [𝕏 @TheGEO\_Lab](https://x.com/TheGEO_Lab) · [LinkedIn](https://linkedin.com/in/arturgeo) · [Reddit](https://www.reddit.com/user/Alternative_Teach_74/)
 
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Licence](https://img.shields.io/badge/licence-MIT-green)
@@ -26,7 +26,7 @@ Most memory guides cover one approach. This skill covers the full spectrum with 
 - ✅ **Hooks integration** — auto-save memory on Stop, PreToolUse, PostToolUse events
 - ✅ **Anti-pattern guide** — common mistakes that corrupt or bloat memory
 - ✅ **Graph-based memory** — entity relationships, not just key-value storage
-- ✅ **Production-tested** — patterns used daily across 5 production tools at The GEO Lab
+- ✅ **Production-tested** — patterns used in production at **[thegeolab.net](https://thegeolab.net)**
 
 ## Memory Patterns
 
